@@ -1,0 +1,22 @@
+# 环境变量示例文件
+# 复制此文件为 .env 并填入实际的配置信息
+# .env 文件已被 .gitignore 忽略，不会被上传到版本控制
+
+# API 密钥（如果需要）
+# CROSSREF_API_KEY=your_crossref_api_key_here
+# GOOGLE_SCHOLAR_API_KEY=your_google_scholar_api_key_here
+
+# 代理设置（如果需要）
+# HTTP_PROXY=http://proxy.example.com:8080
+# HTTPS_PROXY=http://proxy.example.com:8080
+
+# 超时设置（秒）
+# REQUEST_TIMEOUT=30
+# MAX_RETRIES=2
+
+# 日志级别
+# LOG_LEVEL=INFO
+
+# 其他配置
+# DEBUG=False
+

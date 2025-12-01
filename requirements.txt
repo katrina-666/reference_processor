@@ -1,0 +1,6 @@
+requests>=2.31.0
+bibtexparser>=1.4.0
+habanero>=1.2.0
+scholarly>=1.7.0
+# tkinter 是 Python 标准库，无需安装
+
